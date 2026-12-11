@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#161005">
 <meta name="description" content="الکترونیک و سیستم‌های نهفته — نقشه‌راه مرحله‌ای SACE با آزمون تشخیصی و مسیر ادامه.">
 <meta property="og:title" content="ELECTRONICS & EMBEDDED | SACE Roadmap">
-<meta property="og:description" content="پایهٔ سخت‌افزاریِ IoT، رباتیک و مهندسی پزشکی: برق و ایمنی، بردبورد و اندازه‌گیری، آردوینو و ESP32، سنسور و عملگر، پروتکل‌های ارتباطی، طراحی PCB با KiC">
+<meta property="og:description" content="الکترونیک در ایران خوب درس داده می‌شود، اما بیشتر در مرز مدار و اندازه‌گیری می‌ماند: نرم‌افزار نهفته، تست، نسخه‌بندی و امنیت دستگاه معمولاً جا می‌افتن">
 <meta property="og:url" content="https://shaiinarab.github.io/sace-roadmap-electronics/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://shaiinarab.github.io/sace-roadmap-electronics/">
@@ -74,18 +74,18 @@ footer a{color:var(--accent)}
 <div class="top"><span>SACE · الکترونیک و سیستم‌های نهفته</span><b>sace-roadmap-electronics</b></div>
 <header class="header"><div class="wrap nav">
 <a class="brand" href="#top"><span class="mark">🔌</span><span>ELECTRONICS<small>الکترونیک و سیستم‌های نهفته</small></span></a>
-<nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#projects">پروژه‌ها</a><a href="#rules">قاعده‌ها</a><a href="#sources">منابع</a></nav>
+<nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#tracks">ورودی‌ها</a><a href="#gaps">شکاف‌ها</a><a href="#projects">پروژه‌ها</a><a href="#rules">قاعده‌ها</a><a href="#sources">منابع</a></nav>
 <a class="nav-cta" href="https://github.com/Shaiinarab/sace-roadmap-electronics">GitHub</a>
 </div></header>
 
-<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="#roadmap"><span class="n">02</span>نقشه</a><a href="#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">04</span>ادامه</a><a href="#sources"><span class="n">05</span>منابع</a><a href="stages.html"><span class="n">06</span>مراحل</a></nav>
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="#roadmap"><span class="n">02</span>نقشه</a><a href="#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">04</span>ادامه</a><a href="#sources"><span class="n">05</span>منابع</a></nav>
 
 <main id="main">
 <section class="hero" id="top"><div class="wrap">
 <p class="eyebrow">SACE ROADMAP · الکترونیک و سیستم‌های نهفته</p>
-<h1>از breadboard<br>تا برد واقعی.</h1>
-<p class="hero-copy">پایهٔ سخت‌افزاریِ IoT، رباتیک و مهندسی پزشکی: برق و ایمنی، بردبورد و اندازه‌گیری، آردوینو و ESP32، سنسور و عملگر، پروتکل‌های ارتباطی، طراحی PCB با KiCad و مدیریت انرژی. اگر قطعه نداری، Wokwi و Tinkercad رایگان‌اند و در مرورگر اجرا می‌شوند.</p>
-<div class="pills"><span class="pill">Arduino</span><span class="pill">ESP32</span><span class="pill">KiCad</span><span class="pill">Wokwi</span><span class="pill">I2C/SPI</span><span class="pill">PWM</span></div>
+<h1>سخت‌افزار بدون نرم‌افزار<br>فقط نصفِ کار است.</h1>
+<p class="hero-copy">الکترونیک در ایران خوب درس داده می‌شود، اما بیشتر در مرز مدار و اندازه‌گیری می‌ماند: نرم‌افزار نهفته، تست، نسخه‌بندی و امنیت دستگاه معمولاً جا می‌افتند. این مسیر برای دانشجوی کامپیوتری که می‌خواهد به سخت‌افزار نزدیک شود و برای دانشجوی برق/الکترونیک که می‌خواهد شکاف نرم‌افزاری‌اش را پر کند، همان مقصد را با دو مسیر ورودی طی می‌کند.</p>
+<div class="pills"><span class="pill">ESP32/ESP-IDF</span><span class="pill">FreeRTOS</span><span class="pill">KiCad</span><span class="pill">Logic Analyzer</span><span class="pill">I2C/SPI</span><span class="pill">OTA امن</span><span class="pill">بودجهٔ توان</span></div>
 <div class="actions"><a class="cta" href="#roadmap">شروع مسیر</a><a class="cta ghost" href="#sace-diag">آزمون تشخیصی: جایت کجاست؟</a></div>
 </div></section>
 <section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «الکترونیک و نهفته» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطهٔ شروع صادقانهٔ مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن یک آزمون تشخیصی پایین صفحه هست که جایت را دقیق می‌گوید.</p><ul class="sace-reqs"><li><b>علاقه به ساختن</b><span>هیچ پیش‌نیاز رسمی لازم نیست؛ مرحلهٔ ۰ از صفر شروع می‌کند.</span></li><li><b>یک کیت آردوینو یا شبیه‌ساز رایگان</b><span>Wokwi و Tinkercad بدون خرید قطعه کار می‌کنند؛ بعداً یک کیت ساده کافی است.</span></li><li><b>مولتی‌متر (اختیاری اما مفید)</b><span>برای اندازه‌گیری واقعی؛ در نبودش شبیه‌ساز جایش را می‌گیرد.</span></li><li><b>محل کار ایمن</b><span>هیچ اتصالی به برق شهر بدون نظارت؛ همه‌چیز با ۵ ولت شروع می‌شود.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: کاملاً مبتدی</span><span class="sace-tag">۸ مرحله + پروژه پایانی</span><span class="sace-tag">آردوینو/ESP32 + KiCad + Wokwi</span><span class="sace-tag">پایهٔ IoT، رباتیک و مهندسی پزشکی</span></div></section>
@@ -96,10 +96,25 @@ footer a{color:var(--accent)}
 <div class="grid"><article class="card"><span class="num">00</span><h3>برق، ایمنی و ابزار</h3><p>قانون اهم و قاعدهٔ طلایی: جریان را محدود کن.</p><ul><li>ولتاژ، جریان، مقاومت و توان</li><li>محدودسازی جریان LED و تقسیم ولتاژ</li><li>ایمنی: فقط ۵ ولت تا وقتی مطمئن نشده‌ای</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">01</span><h3>بردبورد، لحیم و اندازه‌گیری</h3><p>مدار را قبل از لحیم بساز و تست کن.</p><ul><li>ریل تغذیه و اتصالات بردبورد</li><li>مولتی‌متر: ولتاژ، پیوستگی، مقاومت</li><li>لحیم‌کاری امن و تشخیص اتصال سرد</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">02</span><h3>میکروکنترلر: آردوینو و ESP32</h3><p>از blink تا خواندن ADC.</p><ul><li>پین دیجیتال/آنالوگ و PWM</li><li>ADC و نویز خواندن</li><li>زمان‌بندی با millis و وقفه</li></ul><span class="lvl">مبتدی تا میانی</span></article><article class="card"><span class="num">03</span><h3>سنسورها و عملگرها</h3><p>دما، نور، فاصله، موتور و رله.</p><ul><li>سنسور آنالوگ/دیجیتال و کالیبراسیون</li><li>پل H و کنترل سرعت</li><li>رله و بار ایمن</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">04</span><h3>ارتباط: UART، I2C، SPI، MQTT</h3><p>دستگاه‌ها باید با هم حرف بزنند.</p><ul><li>تفاوت‌ها و انتخاب درست</li><li>آدرس‌دهی I2C و اشکال‌زدایی</li><li>MQTT و پیام سبک در IoT</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">05</span><h3>طراحی PCB با KiCad</h3><p>از شماتیک تا فایل ساخت.</p><ul><li>شماتیک، netlist و footprint</li><li>مسیرکشی، DRC و ماسک لحیم</li><li>تولید و بازبینی قبل از سفارش</li></ul><span class="lvl">میانی تا پیشرفته</span></article><article class="card"><span class="num">06</span><h3>زمان‌بندی، وقفه و انرژی</h3><p>دستگاهی که باتری می‌خورد، شکست خورده است.</p><ul><li>وقفه و حلقهٔ main</li><li>deep sleep و بیداری سنسور</li><li>محاسبهٔ بودجهٔ انرژی</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">CAP</span><h3>پروژهٔ پایانی: گرهٔ IoT</h3><p>پایدار، قابل بازیابی و مستند.</p><ul><li>سنسور + پردازش + ارتباط</li><li>بازیابی خطا و reconnect</li><li>README سخت‌افزاری و شماتیک</li></ul><span class="lvl">پایانی</span></article></div>
 </div></section>
 
+<section class="section alt" id="tracks"><div class="wrap">
+<h2>از کدام در وارد می‌شوی؟</h2>
+<p class="lead">این مسیر عمداً دو در دارد. یکی برای دانشجوی کامپیوتر که به این حوزه علاقه دارد و درس‌های سخت‌افزاری/زیستی را ندیده؛ یکی برای دانشجوی مهندسی پزشکی یا الکترونیک که مدار و فیزیولوژی را خوانده اما نرم‌افزار، داده و تست را کم دارد. هر دو به یک جا می‌رسند؛ فقط نقطهٔ شروع فرق دارد.</p>
+<div class="grid">
+<div class="card"><div class="num">A</div><h3>اگر دانشجوی کامپیوتر</h3><p>منطق دیجیتال را می‌دانی؛ مدار و اندازه‌گیری را به‌اندازهٔ نیاز بردار.</p><ul><li>از ۰۲ (میکروکنترلر) شروع کن و ۰۰/۰۱ را فقط برای ایمنی و ابزار بخوان.</li><li>وقتت را روی فریمور، پروتکل و دیباگ بگذار، نه طراحی آنالوگ.</li><li>پورتفولیو: کد نهفتهٔ تست‌شده + شماتیک خوانا، حتی اگر برد ساده باشد.</li></ul></div>
+<div class="card"><div class="num">B</div><h3>اگر دانشجوی برق یا الکترونیک</h3><p>مدار را داری؛ نرم‌افزار، تست و امنیت دستگاه را کامل کن.</p><ul><li>از ۰۲ تا ۰۴ سریع رد شو و روی ۰۵ (PCB) و ۰۶ (زمان‌بندی/انرژی) عمیق شو.</li><li>C مدرن، git، تست واحد و CI را جزو مهارت اصلی بدان.</li><li>پورتفولیو: فریمور با تست خودکار + مستند به‌روزرسانی امن.</li></ul></div>
+</div>
+</div></section>
+
+<section class="section" id="gaps"><div class="wrap">
+<h2>درس‌هایی که برنامهٔ درسی جا گذاشته</h2>
+<p class="lead">برنامهٔ الکترونیک ایران در بخش مدار قوی است و در بخش نرم‌افزار دستگاه نازک. این جدول همان نازکی‌ها را نام می‌برد و برای هر کدام یک جایگزین آزاد می‌دهد تا مستقل از سرفصل، شکاف را ببندی.</p>
+<div class="tablewrap"><table><thead><tr><th>شکاف</th><th>چرا اهمیت دارد</th><th>جایگزین آزاد</th></tr></thead><tbody><tr><td><strong>برنامه‌نویسی نهفتهٔ واقعی</strong></td><td>یک درس مقدماتی معمولاً به C مدرن، ساختار پروژه و RTOS نمی‌رسد.</td><td>ESP-IDF + آزمایش FreeRTOS</td></tr><tr><td><strong>تست و CI برای فریمور</strong></td><td>تقریباً هیچ‌جا درس داده نمی‌شود؛ بدون آن هر تغییر یک ریسک است.</td><td>Unity/Ceedling + رانر خودکار</td></tr><tr><td><strong>امنیت دستگاه و OTA امضاشده</strong></td><td>در برنامه‌ها غایب است اما شرط ورود به بازار است.</td><td>threat model + secure boot concepts</td></tr><tr><td><strong>بودجهٔ توان و مدیریت انرژی</strong></td><td>کم‌پوشش می‌ماند و در محصول واقعی حیاتی است.</td><td>اندازه‌گیری جریان + deep sleep</td></tr><tr><td><strong>طراحی برای تولید (DFM/DRC/BOM)</strong></td><td>کلاس PCB به مسیرکشی ختم می‌شود، نه به تولید.</td><td>KiCad DRC + بازبینی BOM</td></tr><tr><td><strong>آنالوگ کاربردی و نویز</strong></td><td>برای دانشجوی کامپیوتر غایب؛ برای برقی‌ها اغلب تئوری.</td><td>زنجیرهٔ سیگنال + تحلیل نویز</td></tr><tr><td><strong>قرارداد رابط سخت‌افزار/نرم‌افزار</strong></td><td>منبع بیشترِ باگ‌های تیمی، هیچ درسی ندارد.</td><td>نقشهٔ پین + پروتکل مکتوب + تست قرارداد</td></tr><tr><td><strong>مستندسازی و بازبینی طراحی</strong></td><td>بازبینی همتا در سخت‌افزار جا افتاده است.</td><td>شماتیک + README + changelog</td></tr></tbody></table></div>
+</div></section>
+
 <section class="section alt" id="projects"><div class="wrap">
 <h2>پروژه‌های عملی</h2>
 <p class="lead">مفهوم بدون ساخت، فراموش می‌شود. این‌ها حداقلِ قابل ارائه برای پورتفولیو هستند.</p>
-<div class="grid"><article class="card"><h3>ایستگاه دما/رطوبت</h3><p>خواندن، کالیبراسیون و ارسال MQTT.</p></article><article class="card"><h3>کنترل موتور با PWM</h3><p>پل H، رمپ نرم و سنسور جریان.</p></article><article class="card"><h3>PCB یک سنسور</h3><p>شماتیک تا DRC و فایل تولید.</p></article><article class="card"><h3>گرهٔ کم‌مصرف</h3><p>deep sleep و محاسبهٔ عمر باتری.</p></article></div>
+<div class="grid"><article class="card"><h3>ایستگاه دما/رطوبت</h3><p>خواندن، کالیبراسیون و ارسال MQTT.</p></article><article class="card"><h3>کنترل موتور با PWM</h3><p>پل H، رمپ نرم و سنسور جریان.</p></article><article class="card"><h3>PCB یک سنسور</h3><p>شماتیک تا DRC و فایل تولید.</p></article><article class="card"><h3>گرهٔ کم‌مصرف</h3><p>deep sleep و محاسبهٔ عمر باتری.</p></article><article class="card"><h3>قرارداد رابط</h3><p>برای یک برد، نقشهٔ پین، پروتکل و رفتار خطا را مکتوب کن؛ سپس یک تست روی هاست بنویس که همان قرارداد را بسنجد.</p></article><article class="card"><h3>زنجیرهٔ سیگنال تا نرم‌افزار</h3><p>یک سنسور آنالوگ را از تقسیم‌کنندهٔ ولتاژ و ADC تا فیلتر نرم‌افزاری و گزارش کالیبراسیون دنبال کن.</p></article></div>
 </div></section>
 
 <section class="section" id="rules"><div class="wrap">
