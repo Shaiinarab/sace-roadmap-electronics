@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#161005">
+<meta name="description" content="الکترونیک و سیستم‌های نهفته — نقشه‌راه مرحله‌ای SACE با آزمون تشخیصی و مسیر ادامه.">
+<meta property="og:title" content="ELECTRONICS & EMBEDDED | SACE Roadmap">
+<meta property="og:description" content="پایهٔ سخت‌افزاریِ IoT، رباتیک و مهندسی پزشکی: برق و ایمنی، بردبورد و اندازه‌گیری، آردوینو و ESP32، سنسور و عملگر، پروتکل‌های ارتباطی، طراحی PCB با KiC">
+<meta property="og:url" content="https://shaiinarab.github.io/sace-roadmap-electronics/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shaiinarab.github.io/sace-roadmap-electronics/">
+<title>ELECTRONICS & EMBEDDED Roadmap | SACE</title>
+<style>
+:root{color-scheme:dark;--bg:#161005;--panel:#241a09;--panel2:#2e2110;--line:#4d3818;--text:#fdf3e4;--muted:#c3a882;--accent:#ffb347;--radius:20px;--ink:#161005}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:radial-gradient(ellipse at 84% 0%,#2e2110 0,transparent 36rem),radial-gradient(ellipse at 6% 42%,#241a09 0,transparent 32rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+.skip{position:absolute;top:-3rem;right:1rem;background:var(--accent);color:var(--ink);padding:8px 14px;border-radius:8px;z-index:30}.skip:focus{top:12px}
+.top{border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);padding:8px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.top b{color:var(--accent);letter-spacing:.1em;direction:ltr}
+.header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,#161005 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;direction:ltr;letter-spacing:.06em}
+.mark{width:38px;height:38px;border:1px solid var(--accent);border-radius:11px;display:grid;place-items:center;font-size:19px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0;text-align:right;direction:rtl}
+.navlinks{display:flex;gap:18px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.navlinks a:hover{color:var(--accent)}
+.nav-cta{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--accent);font-size:12px;white-space:nowrap}
+.hero{padding:64px 0 8px}
+.eyebrow{font:11px system-ui;letter-spacing:.18em;color:var(--accent);direction:ltr;text-align:right;margin:0}
+h1{font-size:clamp(30px,5.2vw,52px);line-height:1.35;margin:10px 0 14px}
+.hero-copy{color:var(--muted);max-width:780px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.pill{border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 13px;font-size:12px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 30px}
+.cta{display:inline-block;background:var(--accent);color:var(--ink);font-weight:800;border-radius:12px;padding:11px 24px}
+.cta.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.section{padding:42px 0}
+.section.alt{background:color-mix(in srgb,var(--panel) 42%,transparent);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3.4vw,32px);margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:border-color .18s ease,transform .18s ease}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.card h3{margin:6px 0 8px;font-size:18px;line-height:1.5}
+.card p{color:var(--muted);font-size:13.5px;margin:0 0 8px}
+.card ul{color:var(--muted);font-size:13px;padding-right:18px;margin:0}
+.card li{margin:4px 0}
+.lvl{display:inline-block;margin-top:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:11px;color:var(--accent)}
+code{direction:ltr;display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:12px;color:var(--accent)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+th,td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:right;vertical-align:top}
+th{background:var(--panel2);color:var(--accent);font-weight:700}
+td{color:var(--muted)}tr:last-child td{border-bottom:0}
+.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:0;list-style:none;margin:0}
+.sources a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}
+.sources a:hover{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:12.5px}
+footer a{color:var(--accent)}
+@media(max-width:760px){
+  .navlinks{display:none}
+  .hero{padding:44px 0 4px}
+  .section{padding:32px 0}
+  .card{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="./assets/sace-pathway.css">
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<div class="top"><span>SACE · الکترونیک و سیستم‌های نهفته</span><b>sace-roadmap-electronics</b></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">🔌</span><span>ELECTRONICS<small>الکترونیک و سیستم‌های نهفته</small></span></a>
+<nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#projects">پروژه‌ها</a><a href="#rules">قاعده‌ها</a><a href="#sources">منابع</a></nav>
+<a class="nav-cta" href="https://github.com/Shaiinarab/sace-roadmap-electronics">GitHub</a>
+</div></header>
+
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="#roadmap"><span class="n">02</span>نقشه</a><a href="#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">04</span>ادامه</a><a href="#sources"><span class="n">05</span>منابع</a></nav>
+
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">SACE ROADMAP · الکترونیک و سیستم‌های نهفته</p>
+<h1>از breadboard<br>تا برد واقعی.</h1>
+<p class="hero-copy">پایهٔ سخت‌افزاریِ IoT، رباتیک و مهندسی پزشکی: برق و ایمنی، بردبورد و اندازه‌گیری، آردوینو و ESP32، سنسور و عملگر، پروتکل‌های ارتباطی، طراحی PCB با KiCad و مدیریت انرژی. اگر قطعه نداری، Wokwi و Tinkercad رایگان‌اند و در مرورگر اجرا می‌شوند.</p>
+<div class="pills"><span class="pill">Arduino</span><span class="pill">ESP32</span><span class="pill">KiCad</span><span class="pill">Wokwi</span><span class="pill">I2C/SPI</span><span class="pill">PWM</span></div>
+<div class="actions"><a class="cta" href="#roadmap">شروع مسیر</a><a class="cta ghost" href="#sace-diag">آزمون تشخیصی: جایت کجاست؟</a></div>
+</div></section>
+<section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «الکترونیک و نهفته» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطهٔ شروع صادقانهٔ مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن یک آزمون تشخیصی پایین صفحه هست که جایت را دقیق می‌گوید.</p><ul class="sace-reqs"><li><b>علاقه به ساختن</b><span>هیچ پیش‌نیاز رسمی لازم نیست؛ مرحلهٔ ۰ از صفر شروع می‌کند.</span></li><li><b>یک کیت آردوینو یا شبیه‌ساز رایگان</b><span>Wokwi و Tinkercad بدون خرید قطعه کار می‌کنند؛ بعداً یک کیت ساده کافی است.</span></li><li><b>مولتی‌متر (اختیاری اما مفید)</b><span>برای اندازه‌گیری واقعی؛ در نبودش شبیه‌ساز جایش را می‌گیرد.</span></li><li><b>محل کار ایمن</b><span>هیچ اتصالی به برق شهر بدون نظارت؛ همه‌چیز با ۵ ولت شروع می‌شود.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: کاملاً مبتدی</span><span class="sace-tag">۸ مرحله + پروژه پایانی</span><span class="sace-tag">آردوینو/ESP32 + KiCad + Wokwi</span><span class="sace-tag">پایهٔ IoT، رباتیک و مهندسی پزشکی</span></div></section>
+
+<section class="section" id="roadmap"><div class="wrap">
+<h2>نقشهٔ مرحله‌به‌مرحله</h2>
+<p class="lead">هر مرحله یک خروجی قابل نشان دادن دارد. سطح هر کارت نوشته شده تا بدانی از کجا وارد شوی؛ اگر جا ماندی، آزمون تشخیصی پایین صفحه دقیقاً می‌گوید کدام مفهوم را باید اول رفع کنی.</p>
+<div class="grid"><article class="card"><span class="num">00</span><h3>برق، ایمنی و ابزار</h3><p>قانون اهم و قاعدهٔ طلایی: جریان را محدود کن.</p><ul><li>ولتاژ، جریان، مقاومت و توان</li><li>محدودسازی جریان LED و تقسیم ولتاژ</li><li>ایمنی: فقط ۵ ولت تا وقتی مطمئن نشده‌ای</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">01</span><h3>بردبورد، لحیم و اندازه‌گیری</h3><p>مدار را قبل از لحیم بساز و تست کن.</p><ul><li>ریل تغذیه و اتصالات بردبورد</li><li>مولتی‌متر: ولتاژ، پیوستگی، مقاومت</li><li>لحیم‌کاری امن و تشخیص اتصال سرد</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">02</span><h3>میکروکنترلر: آردوینو و ESP32</h3><p>از blink تا خواندن ADC.</p><ul><li>پین دیجیتال/آنالوگ و PWM</li><li>ADC و نویز خواندن</li><li>زمان‌بندی با millis و وقفه</li></ul><span class="lvl">مبتدی تا میانی</span></article><article class="card"><span class="num">03</span><h3>سنسورها و عملگرها</h3><p>دما، نور، فاصله، موتور و رله.</p><ul><li>سنسور آنالوگ/دیجیتال و کالیبراسیون</li><li>پل H و کنترل سرعت</li><li>رله و بار ایمن</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">04</span><h3>ارتباط: UART، I2C، SPI، MQTT</h3><p>دستگاه‌ها باید با هم حرف بزنند.</p><ul><li>تفاوت‌ها و انتخاب درست</li><li>آدرس‌دهی I2C و اشکال‌زدایی</li><li>MQTT و پیام سبک در IoT</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">05</span><h3>طراحی PCB با KiCad</h3><p>از شماتیک تا فایل ساخت.</p><ul><li>شماتیک، netlist و footprint</li><li>مسیرکشی، DRC و ماسک لحیم</li><li>تولید و بازبینی قبل از سفارش</li></ul><span class="lvl">میانی تا پیشرفته</span></article><article class="card"><span class="num">06</span><h3>زمان‌بندی، وقفه و انرژی</h3><p>دستگاهی که باتری می‌خورد، شکست خورده است.</p><ul><li>وقفه و حلقهٔ main</li><li>deep sleep و بیداری سنسور</li><li>محاسبهٔ بودجهٔ انرژی</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">CAP</span><h3>پروژهٔ پایانی: گرهٔ IoT</h3><p>پایدار، قابل بازیابی و مستند.</p><ul><li>سنسور + پردازش + ارتباط</li><li>بازیابی خطا و reconnect</li><li>README سخت‌افزاری و شماتیک</li></ul><span class="lvl">پایانی</span></article></div>
+</div></section>
+
+<section class="section alt" id="projects"><div class="wrap">
+<h2>پروژه‌های عملی</h2>
+<p class="lead">مفهوم بدون ساخت، فراموش می‌شود. این‌ها حداقلِ قابل ارائه برای پورتفولیو هستند.</p>
+<div class="grid"><article class="card"><h3>ایستگاه دما/رطوبت</h3><p>خواندن، کالیبراسیون و ارسال MQTT.</p></article><article class="card"><h3>کنترل موتور با PWM</h3><p>پل H، رمپ نرم و سنسور جریان.</p></article><article class="card"><h3>PCB یک سنسور</h3><p>شماتیک تا DRC و فایل تولید.</p></article><article class="card"><h3>گرهٔ کم‌مصرف</h3><p>deep sleep و محاسبهٔ عمر باتری.</p></article></div>
+</div></section>
+
+<section class="section" id="rules"><div class="wrap">
+<h2>قاعده‌های کار</h2>
+<p class="lead">این قاعده‌ها برای ایمنی، صداقت فنی و بازتولیدپذیری‌اند؛ نه برای سخت‌گیری بی‌دلیل.</p>
+<div class="tablewrap"><table><thead><tr><th>قاعده</th><th>چرا</th></tr></thead><tbody><tr><td>ایمنی اول</td><td>هیچ اتصال به برق شهر بدون نظارت؛ همه‌چیز با ۵ ولت شروع می‌شود.</td></tr><tr><td>اول شبیه‌ساز</td><td>Wokwi/Tinkercad پیش از خرید قطعه؛ مدار را قبل از هزینه تست کن.</td></tr><tr><td>هر برد، شماتیک</td><td>برد بدون شماتیک و فهرست قطعات، قابل نگه‌داری نیست.</td></tr><tr><td>کد قابل بازگشایی</td><td>نسخهٔ کتابخانه‌ها و پین‌ها مستند شود.</td></tr></tbody></table></div>
+</div></section>
+
+<section class="section alt" id="sources"><div class="wrap">
+<h2>منابع آزاد</h2>
+<p class="lead">مرجع مطالعه، نه محتوای کپی‌شده. مجوز هر منبع را جدا رعایت کن.</p>
+<ul class="sources"><li><a href="https://docs.arduino.cc/" target="_blank" rel="noopener noreferrer">Arduino Docs ↗</a></li><li><a href="https://docs.espressif.com/projects/esp-idf/" target="_blank" rel="noopener noreferrer">ESP-IDF ↗</a></li><li><a href="https://docs.kicad.org/" target="_blank" rel="noopener noreferrer">KiCad Docs ↗</a></li><li><a href="https://wokwi.com/" target="_blank" rel="noopener noreferrer">Wokwi ↗</a></li><li><a href="https://www.tinkercad.com/circuits" target="_blank" rel="noopener noreferrer">Tinkercad Circuits ↗</a></li><li><a href="https://mqtt.org/" target="_blank" rel="noopener noreferrer">MQTT ↗</a></li></ul>
+</div></section>
+
+<section class="sace-diag" id="sace-diag"></section><section class="sace-next" id="next-steps"><p class="sace-eyebrow">WHERE TO CONTINUE</p><h2>از اینجا کجا ادامه بدهی؟ — محبوب‌ترین شاخه‌ها</h2><p class="sace-sub">پایان این مسیر، شروع یک کار واقعی است. این شاخه‌ها پرکاربردترین ادامه‌های همین مسیرند — و در کارگاه‌های SACE به هم وصل می‌شوند.</p><div class="sace-links"><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-networking/"><b>اینترنت اشیا و خانهٔ هوشمند</b><span>گره‌های واقعی، پروتکل و امنیت در کارگاه IoT.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-hub/programs/"><b>رباتیک</b><span>میکروکنترلر + موتور + سنسور؛ ادامه در کارگاه رباتیک.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-biomedical/"><b>سیگنال زیستی و دستگاه پزشکی</b><span>همین بردها پایهٔ ثبت ECG/EMG در مسیر مهندسی پزشکی است.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-hub/programs/"><b>کارگاه: سخت‌افزار بدون آزمایشگاه</b><span>ساخت آزمایشگاه خانگی کم‌هزینه با ابزار حداقلی.</span></a></div></section></main>
+
+<footer><div class="wrap">
+<p><b>SACE · الکترونیک و سیستم‌های نهفته</b> — بخشی از اکوسیستم یادگیری انجمن علمی مهندسی کامپیوتر. وضعیت برنامه پیشنهادی است و تصویب رسمی نیست.</p>
+<p><a href="https://shaiinarab.github.io/sace-hub/programs/">همهٔ مسیرها</a> · <a href="https://shaiinarab.github.io/sace-hub/">هاب SACE</a> · <a href="https://github.com/Shaiinarab/sace-roadmap-electronics">مخزن</a></p>
+</div></footer>
+<script>window.SACE_DIAG={"title": "آزمون تشخیصی مسیر — اول جایت را پیدا کن، بعد شروع کن", "intro": "به هر مرحله‌ای که بلد نیستی صادقانه «نمی‌دانم» بزن. نتیجه می‌گوید: تازه شروع می‌کنی، وسط مسیری، در آخرین ایستگاهی، یا روی یک مفهوم مشخص گیر کرده‌ای — و دقیقاً همان مفهوم کجاست.", "stages": [{"num": "00", "title": "برق، ایمنی و ابزار", "qs": [{"q": "قانون اهم چه رابطه‌ای را بیان می‌کند؟", "opts": ["توان = ولتاژ × جریان", "ولتاژ = جریان × مقاومت", "جریان = مقاومت ÷ ولتاژ", "ولتاژ همیشه ثابت است"], "a": 1, "concept": "قانون اهم"}, {"q": "چرا هیچ‌وقت LED را بدون مقاومت به منبع وصل نمی‌کنیم؟", "opts": ["چون رنگش عوض می‌شود", "چون جریان بی‌کنترل باعث سوختن LED و گرم شدن می‌شود", "چون ولتاژ کم می‌شود", "چون مدار باز می‌شود"], "a": 1, "concept": "محدودسازی جریان"}]}, {"num": "01", "title": "بردبورد، لحیم و اندازه‌گیری", "qs": [{"q": "در بردبورد، ردیف‌های کناری (rails) چه نقشی دارند؟", "opts": ["اتصال به USB", "ریل تغذیه/زمین مشترک در طول برد", "محل آی‌سی", "خروجی آنالوگ"], "a": 1, "concept": "ریل تغذیه در بردبورد"}, {"q": "مولتی‌متر در حالت «پیوستگی» (continuity) چه چیزی را تست می‌کند؟", "opts": ["ولتاژ", "وجود اتصال الکتریکی بین دو نقطه", "جریان", "فرکانس"], "a": 1, "concept": "تست پیوستگی"}]}, {"num": "02", "title": "میکروکنترلر: آردوینو و ESP32", "qs": [{"q": "پین آنالوگ در میکروکنترلر چه چیزی می‌خواند؟", "opts": ["سطح ولتاژ پیوسته و تبدیل به عدد", "فقط صفر و یک دیجیتال", "فرکانس رادیویی", "جریان بالا"], "a": 0, "concept": "ADC و خواندن آنالوگ"}, {"q": "وقتی از delay() زیاد استفاده می‌کنیم چه مشکلی پیش می‌آید؟", "opts": ["حافظه پر می‌شود", "اجرای بقیهٔ کارها متوقف می‌شود؛ باید millis() یا وقفه استفاده کرد", "ولتاژ می‌افتد", "پین می‌سوزد"], "a": 1, "concept": "زمان‌بندی غیرمسدودکننده"}]}, {"num": "03", "title": "سنسورها و عملگرها", "qs": [{"q": "برای اندازه‌گیری دما با LM35، خروجی آنالوگ چه چیزی است؟", "opts": ["جریان", "ولتاژ متناسب با دما", "فرکانس", "مقاومت"], "a": 1, "concept": "سنسور آنالوگ خطی"}, {"q": "درایو موتور DC با پل H چه امکانی می‌دهد؟", "opts": ["فقط روشن/خاموش", "چرخش در دو جهت و کنترل سرعت با PWM", "افزایش ولتاژ", "اتصال به وای‌فای"], "a": 1, "concept": "پل H و کنترل جهت"}]}, {"num": "04", "title": "ارتباط: UART، I2C، SPI و MQTT", "qs": [{"q": "I2C با SPI چه تفاوت اساسی دارد؟", "opts": ["I2C سریع‌تر مطلق است", "I2C با دو خط و آدرس‌دهی چند دستگاه؛ SPI با خطوط بیشتر و سرعت بالاتر", "SPI فقط برای سنسور است", "هیچ تفاوتی ندارند"], "a": 1, "concept": "مقایسهٔ I2C و SPI"}, {"q": "MQTT برای چه نوع پروژه‌ای مناسب است؟", "opts": ["پروژهٔ آفلاین تک‌برد", "ارسال پیام سبک بین دستگاه و سرور در IoT", "طراحی PCB", "لحیم‌کاری"], "a": 1, "concept": "MQTT در IoT"}]}, {"num": "05", "title": "طراحی PCB با KiCad", "qs": [{"q": "پیش از ارسال PCB به ساخت، کدام مرحله حتماً لازم است؟", "opts": ["رنگ‌آمیزی", "بررسی قواعد طراحی (DRC) و نقشهٔ اتصال (netlist) درست", "خرید قطعات", "نصب IDE"], "a": 1, "concept": "DRC و netlist"}, {"q": "ماسک لحیم (solder mask) چه کاری می‌کند؟", "opts": ["هدایت جریان", "جلوگیری از پل‌شدن لحیم روی مسیرهای ناخواسته و محافظت از مس", "افزایش فرکانس", "خنک‌کاری"], "a": 1, "concept": "نقش solder mask"}]}, {"num": "06", "title": "زمان‌بندی، وقفه و مصرف انرژی", "qs": [{"q": "وقتی وقفه (interrupt) اجرا می‌شود، حلقهٔ اصلی چه می‌شود؟", "opts": ["پاک می‌شود", "موقتاً متوقف و بعد ادامه پیدا می‌کند", "دو برابر سریع می‌شود", "ریست می‌شود"], "a": 1, "concept": "رفتار وقفه"}, {"q": "برای خواب کم‌مصرف ESP32 کدام روش مناسب است؟", "opts": ["بیشتر روشن بماند", "حالت deep sleep با بیداری زمان‌دار یا سنسور", "افزایش ولتاژ", "حذف وای‌فای"], "a": 1, "concept": "مدیریت انرژی در نهفته"}]}, {"num": "07", "title": "پروژهٔ پایانی: گرهٔ IoT قابل اعتماد", "qs": [{"q": "معیار پذیرش گرهٔ IoT چیست؟", "opts": ["روشن شدن LED", "سنسور + پردازش + ارتباط پایدار + بازیابی خطا + مستندسازی", "داشتن وای‌فای", "خرید ماژول"], "a": 1, "concept": "پایداری و مستندسازی گره"}]}], "nextLinks": [{"t": "اینترنت اشیا و خانهٔ هوشمند", "href": "https://shaiinarab.github.io/sace-roadmap-networking/", "d": "گره‌های واقعی، پروتکل و امنیت در کارگاه IoT."}, {"t": "رباتیک", "href": "https://shaiinarab.github.io/sace-hub/programs/", "d": "میکروکنترلر + موتور + سنسور؛ ادامه در کارگاه رباتیک."}, {"t": "سیگنال زیستی و دستگاه پزشکی", "href": "https://shaiinarab.github.io/sace-roadmap-biomedical/", "d": "همین بردها پایهٔ ثبت ECG/EMG در مسیر مهندسی پزشکی است."}, {"t": "کارگاه: سخت‌افزار بدون آزمایشگاه", "href": "https://shaiinarab.github.io/sace-hub/programs/", "d": "ساخت آزمایشگاه خانگی کم‌هزینه با ابزار حداقلی."}]};</script><script src="./assets/sace-diag.js"></script></body>
+</html>
