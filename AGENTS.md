@@ -10,7 +10,7 @@ verified: 2026-12-11
 
 # ELECTRONICS & EMBEDDED Roadmap | SACE — agent instructions
 
-Repo `sace-roadmap-electronics` (folder `roadmaps/electronics-roadmap/`, independent git clone — the Uni
+Repo `sace-roadmap-electronics` (folder `association/roadmaps/electronics-roadmap/`, independent git clone — the Uni
 workspace is not one repo, so there is no workspace-level undo here).
 
 ## Read first (pointers, do not rediscover)
